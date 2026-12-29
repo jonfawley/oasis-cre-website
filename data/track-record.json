@@ -1,0 +1,215 @@
+{
+  "deals": [
+    {
+      "id": "space-squared-self-storage",
+      "name": "Space Squared Self Storage",
+      "location": "Grand Rapids, MI",
+      "closed": "September 2024",
+      "closedSort": "2024-09",
+      "pins": [{ "city": "Grand Rapids", "state": "MI", "lat": 42.9632425, "lng": -85.6678639 }]
+    },
+    {
+      "id": "sentry-self-service-storage",
+      "name": "Sentry Self-Service Storage",
+      "location": "Tallahassee, FL",
+      "closed": "August 2024",
+      "closedSort": "2024-08",
+      "pins": [{ "city": "Tallahassee", "state": "FL", "lat": 30.4380832, "lng": -84.2809332 }]
+    },
+    {
+      "id": "brownsburg-east-self-storage",
+      "name": "Brownsburg East Self Storage",
+      "location": "Brownsburg, IN",
+      "closed": "June 2024",
+      "closedSort": "2024-06",
+      "pins": [{ "city": "Brownsburg", "state": "IN", "lat": 39.8444409, "lng": -86.3968962 }]
+    },
+    {
+      "id": "we-stor-of-middleburg",
+      "name": "We Stor of Middleburg",
+      "location": "Middleburg, FL",
+      "closed": "February 2024",
+      "closedSort": "2024-02",
+      "pins": [{ "city": "Middleburg", "state": "FL", "lat": 30.0557025, "lng": -81.9036374 }]
+    },
+    {
+      "id": "bloomington-affordable-self-storage",
+      "name": "Bloomington Affordable Self Storage",
+      "location": "Bloomington, IN",
+      "closed": "August 2023",
+      "closedSort": "2023-08",
+      "pins": [{ "city": "Bloomington", "state": "IN", "lat": 39.1670396, "lng": -86.5342881 }]
+    },
+    {
+      "id": "a1-lakeview-safe-storage",
+      "name": "A-1 Lakeview Safe Storage",
+      "location": "Fayetteville, NC",
+      "closed": "April 2023",
+      "closedSort": "2023-04",
+      "pins": [{ "city": "Fayetteville", "state": "NC", "lat": 35.0525759, "lng": -78.878292 }]
+    },
+    {
+      "id": "mini-maxi-storage",
+      "name": "Mini Maxi Storage",
+      "location": "New Baltimore, MI",
+      "closed": "January 2023",
+      "closedSort": "2023-01",
+      "pins": [{ "city": "New Baltimore", "state": "MI", "lat": 42.6811436, "lng": -82.7368616 }]
+    },
+    {
+      "id": "aplus-self-storage",
+      "name": "A+ Self Storage",
+      "location": "Flint and Swartz Creek, MI",
+      "closed": "September 2022",
+      "closedSort": "2022-09",
+      "pins": [
+        { "city": "Flint", "state": "MI", "lat": 43.0161693, "lng": -83.6900211 },
+        { "city": "Swartz Creek", "state": "MI", "lat": 42.9572508, "lng": -83.8305144 }
+      ]
+    },
+    {
+      "id": "lakeland-climate-controlled-self-storage",
+      "name": "Lakeland Climate Controlled Self Storage",
+      "location": "Lakeland, FL",
+      "closed": "September 2022",
+      "closedSort": "2022-09",
+      "pins": [{ "city": "Lakeland", "state": "FL", "lat": 28.0394654, "lng": -81.9498042 }]
+    },
+    {
+      "id": "st-stephen-storage",
+      "name": "St. Stephen Storage",
+      "location": "St. Stephen, SC",
+      "closed": "August 2022",
+      "closedSort": "2022-08",
+      "pins": [{ "city": "St. Stephen", "state": "SC", "lat": 33.406361, "lng": -79.9293014 }]
+    },
+    {
+      "id": "verona-road-self-storage",
+      "name": "Verona Road Self Storage",
+      "location": "Fitchburg, WI",
+      "closed": "June 2022",
+      "closedSort": "2022-06",
+      "pins": [{ "city": "Fitchburg", "state": "WI", "lat": 43.0020919, "lng": -89.423817 }]
+    },
+    {
+      "id": "mlk-blvd-climate-controlled-self-storage",
+      "name": "MLK Blvd Climate Controlled Self Storage",
+      "location": "Fort Myers, FL",
+      "closed": "June 2022",
+      "closedSort": "2022-06",
+      "pins": [{ "city": "Fort Myers", "state": "FL", "lat": 26.640628, "lng": -81.8723084 }]
+    },
+    {
+      "id": "class-a-kentucky-co",
+      "name": "Class A Kentucky C/O",
+      "location": "Lyndon, KY",
+      "closed": "May 2022",
+      "closedSort": "2022-05",
+      "pins": [{ "city": "Lyndon", "state": "KY", "lat": 38.2567376, "lng": -85.6016275 }]
+    },
+    {
+      "id": "galesburg-mini-storage",
+      "name": "Galesburg Mini Storage",
+      "location": "Galesburg, MI",
+      "closed": "November 2021",
+      "closedSort": "2021-11",
+      "pins": [{ "city": "Galesburg", "state": "MI", "lat": 42.2886529, "lng": -85.418056 }]
+    },
+    {
+      "id": "ace-of-space-place-self-storage",
+      "name": "Ace of Space Place Self Storage",
+      "location": "Pontiac, MI",
+      "closed": "November 2021",
+      "closedSort": "2021-11",
+      "pins": [{ "city": "Pontiac", "state": "MI", "lat": 42.6389216, "lng": -83.2910468 }]
+    },
+    {
+      "id": "detroit-msa-two-property-portfolio",
+      "name": "Detroit MSA Two-Property Portfolio",
+      "location": "Oakland County, MI",
+      "closed": "November 2021",
+      "closedSort": "2021-11",
+      "pins": [{ "city": "Oakland County", "state": "MI", "lat": 42.6618842, "lng": -83.3804439 }]
+    },
+    {
+      "id": "shaw-parkway-storage",
+      "name": "Shaw Parkway Storage",
+      "location": "Sumter, SC",
+      "closed": "November 2021",
+      "closedSort": "2021-11",
+      "pins": [{ "city": "Sumter", "state": "SC", "lat": 33.9204354, "lng": -80.3414693 }]
+    },
+    {
+      "id": "john-fayard-self-storage",
+      "name": "John Fayard Self Storage",
+      "location": "Gulf Shores, AL",
+      "closed": "September 2021",
+      "closedSort": "2021-09",
+      "pins": [{ "city": "Gulf Shores", "state": "AL", "lat": 30.2711224, "lng": -87.6893826 }]
+    },
+    {
+      "id": "freedom-self-storage",
+      "name": "Freedom Self Storage",
+      "location": "Fort Walton Beach, FL",
+      "closed": "September 2021",
+      "closedSort": "2021-09",
+      "pins": [{ "city": "Fort Walton Beach", "state": "FL", "lat": 30.4057552, "lng": -86.618842 }]
+    },
+    {
+      "id": "bagdad-mini-warehouses",
+      "name": "Bagdad Mini Warehouses",
+      "location": "Milton, FL",
+      "closed": "May 2021",
+      "closedSort": "2021-05",
+      "pins": [{ "city": "Milton", "state": "FL", "lat": 30.6324149, "lng": -87.0396881 }]
+    },
+    {
+      "id": "local-self-storage",
+      "name": "Local Self Storage",
+      "location": "Lexington, KY",
+      "closed": "April 2021",
+      "closedSort": "2021-04",
+      "pins": [{ "city": "Lexington", "state": "KY", "lat": 38.0464066, "lng": -84.4970393 }]
+    },
+    {
+      "id": "north-side-self-storage",
+      "name": "North Side Self Storage",
+      "location": "Terre Haute, IN",
+      "closed": "April 2021",
+      "closedSort": "2021-04",
+      "pins": [{ "city": "Terre Haute", "state": "IN", "lat": 39.4667025, "lng": -87.4139119 }]
+    },
+    {
+      "id": "hayes-self-storage",
+      "name": "Hayes Self Storage",
+      "location": "Shelby Township, MI",
+      "closed": "October 2020",
+      "closedSort": "2020-10",
+      "pins": [{ "city": "Shelby Township", "state": "MI", "lat": 42.6696409, "lng": -83.0338011 }]
+    },
+    {
+      "id": "southland-storage-centers-portfolio",
+      "name": "Southland Storage Centers Portfolio",
+      "location": "Baton Rouge, LA",
+      "closed": "September 2020",
+      "closedSort": "2020-09",
+      "pins": [{ "city": "Baton Rouge", "state": "LA", "lat": 30.4494155, "lng": -91.1869659 }]
+    },
+    {
+      "id": "the-storage-vault",
+      "name": "The Storage Vault",
+      "location": "Marshall, MI",
+      "closed": "January 2020",
+      "closedSort": "2020-01",
+      "pins": [{ "city": "Marshall", "state": "MI", "lat": 42.2721367, "lng": -84.9642008 }]
+    },
+    {
+      "id": "elkridge-storage",
+      "name": "Elkridge Storage",
+      "location": "Jeffersonville, IN",
+      "closed": "January 2020",
+      "closedSort": "2020-01",
+      "pins": [{ "city": "Jeffersonville", "state": "IN", "lat": 38.2770227, "lng": -85.7371604 }]
+    }
+  ]
+}

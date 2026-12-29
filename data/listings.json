@@ -1,0 +1,155 @@
+{
+  "listings": [
+    {
+      "id": "ez-go-storage-portfolio",
+      "name": "EZ GO Storage Portfolio",
+      "city": "Armstrong County",
+      "state": "PA",
+      "address": "Armstrong County, PA",
+      "price": "$2,395,000",
+      "units": 323,
+      "rentableSquareFeet": 60950,
+      "description": "Five facilities in Ford City, Kittanning and Manorville",
+      "photo": "/listings/ez-go-storage-portfolio.jpg",
+      "omRequestLink": "/listings/ez-go-storage-portfolio-om.pdf",
+      "status": "new",
+      "contacts": [
+        {
+          "name": "Storm Smitherman",
+          "title": "Self-Storage Advisor",
+          "email": "storm@oasis-cre.com",
+          "phone": "(614) 441-7488"
+        },
+        {
+          "name": "Jon Fawley",
+          "title": "President",
+          "email": "jfawley@oasis-cre.com",
+          "phone": "(937) 602-5193"
+        }
+      ]
+    },
+    {
+      "id": "industrial-blvd-office-park",
+      "name": "45 Industrial Blvd Office Park",
+      "city": "Pensacola",
+      "state": "FL",
+      "address": "45 Industrial Blvd, Pensacola, FL 32503",
+      "price": "$3,200,000",
+      "propertyType": "Office park / flex",
+      "buildingSquareFeet": 23920,
+      "description": "Office park / flex",
+      "photo": "/api/embargoed-photo",
+      "omRequestLink": "",
+      "omRequestHref": "/contact",
+      "status": "new",
+      "contacts": [
+        {
+          "name": "Jon Fawley",
+          "title": "Founder & President",
+          "email": "jfawley@oasis-cre.com",
+          "phone": "937.602.5193"
+        }
+      ]
+    },
+    {
+      "id": "lawson-self-storage",
+      "name": "Lawson Self Storage",
+      "city": "Roanoke",
+      "state": "VA",
+      "price": "Call for Offers",
+      "units": 165,
+      "rentableSquareFeet": 16335,
+      "description": "All Climate Controlled",
+      "photo": "/listings/lawson.jpg",
+      "omRequestLink": "https://drive.google.com/file/d/1OiHHTv5OpJNAh3ifQCMBlOcVzucQkEDG/view",
+      "status": "new",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
+        { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
+      ]
+    },
+    {
+      "id": "cube-it-self-storage",
+      "name": "Cube-IT Self Storage",
+      "city": "Hebron",
+      "state": "KY",
+      "price": "Call for Offers",
+      "units": 187,
+      "rentableSquareFeet": 25350,
+      "description": "Stabilized Site | Perfect for Remote Management | Mix of Climate-Controlled and Not",
+      "photo": "/listings/cube-it.jpg",
+      "omRequestLink": "https://drive.google.com/file/d/1PFLYs-YENKS7t1uyLIPvM6Phq-sqAWgI/view",
+      "status": "new",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" }
+      ]
+    },
+    {
+      "id": "aplus-pensacola-portfolio",
+      "name": "A+ Mini-Storage Portfolio (Central and Downtown Pensacola)",
+      "city": "Pensacola",
+      "state": "FL",
+      "price": "Confidential",
+      "units": 1897,
+      "rentableSquareFeet": 284725,
+      "description": "2 Properties with Class A Construction",
+      "photo": "/listings/pensacola.jpg",
+      "omRequestLink": "",
+      "status": "closed",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
+        { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
+      ]
+    },
+    {
+      "id": "east-lansing-storage",
+      "name": "East Lansing Storage",
+      "city": "East Lansing",
+      "state": "MI",
+      "price": "Confidential",
+      "units": 70,
+      "rentableSquareFeet": 79763,
+      "description": "Class A Construction",
+      "photo": "/listings/east-lansing.jpg",
+      "omRequestLink": "",
+      "status": "closed",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" }
+      ]
+    },
+    {
+      "id": "cubesmart-south-plainfield",
+      "name": "CubeSmart Self Storage of South Plainfield",
+      "city": "South Plainfield",
+      "state": "NJ",
+      "price": "Confidential",
+      "units": 391,
+      "rentableSquareFeet": 33532,
+      "description": "Limited Competition with Expansion Potential",
+      "photo": "/listings/south-plainfield.jpg",
+      "omRequestLink": "https://drive.google.com/file/d/1rkdwBdQlJOZfyLR0unVXdSIz4t6bQUJo/view",
+      "status": "closed",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
+        { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
+      ]
+    },
+    {
+      "id": "thomasville-self-storage",
+      "name": "Thomasville Self Storage",
+      "city": "Thomasville",
+      "state": "NC",
+      "price": "Confidential",
+      "units": 29,
+      "rentableSquareFeet": 3400,
+      "description": "Commercial Space Available",
+      "photo": "/listings/thomasville.jpg",
+      "omRequestLink": "",
+      "status": "closed",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
+        { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
+      ]
+    }
+  ]
+}
