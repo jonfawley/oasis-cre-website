@@ -1,16 +1,13 @@
 import type { MetadataRoute } from "next";
-import { headers } from "next/headers";
+import { site } from "@/lib/site";
 
-export default async function robots(): Promise<MetadataRoute.Robots> {
-  const headerList = await headers();
-  const host = headerList.get("x-forwarded-host") || headerList.get("host") || "localhost:3000";
-  const proto = headerList.get("x-forwarded-proto") || (host.includes("localhost") ? "http" : "https");
+export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
       disallow: ["/admin", "/api"],
     },
-    sitemap: `${proto}://${host}/sitemap.xml`,
+    sitemap: `${site.url}/sitemap.xml`,
   };
 }

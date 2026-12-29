@@ -1,4 +1,5 @@
 export const site = {
+  url: "https://oasis-cre.com",
   name: "Oasis Investment Sales",
   legalName: "Fawley Enterprises LLC d/b/a Oasis Investment Sales",
   license: "CQ1073960",
