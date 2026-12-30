@@ -29,29 +29,6 @@
       ]
     },
     {
-      "id": "industrial-blvd-office-park",
-      "name": "45 Industrial Blvd Office Park",
-      "city": "Pensacola",
-      "state": "FL",
-      "address": "45 Industrial Blvd, Pensacola, FL 32503",
-      "price": "$3,200,000",
-      "propertyType": "Office park / flex",
-      "buildingSquareFeet": 23920,
-      "description": "Office park / flex",
-      "photo": "/api/embargoed-photo",
-      "omRequestLink": "",
-      "omRequestHref": "/contact",
-      "status": "new",
-      "contacts": [
-        {
-          "name": "Jon Fawley",
-          "title": "Founder & President",
-          "email": "jfawley@oasis-cre.com",
-          "phone": "937.602.5193"
-        }
-      ]
-    },
-    {
       "id": "lawson-self-storage",
       "name": "Lawson Self Storage",
       "city": "Roanoke",

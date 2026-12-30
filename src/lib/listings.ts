@@ -41,20 +41,8 @@ const listings = (listingsFile.listings as Listing[]).map((listing) => ({
   contacts: listing.contacts ?? [],
 }));
 
-const INDUSTRIAL_BLVD_LISTING_ID = "industrial-blvd-office-park";
-const INDUSTRIAL_BLVD_PUBLIC_DATE = "2027-02-01";
-
-function todayIsoDate(): string {
-  return new Date().toISOString().slice(0, 10);
-}
-
-function isEmbargoed(listing: Listing): boolean {
-  if (listing.id !== INDUSTRIAL_BLVD_LISTING_ID) return false;
-  return todayIsoDate() < INDUSTRIAL_BLVD_PUBLIC_DATE;
-}
-
 function visibleListings(): Listing[] {
-  return listings.filter((listing) => !isEmbargoed(listing));
+  return listings;
 }
 
 export function isOpenListing(listing: Listing): boolean {
