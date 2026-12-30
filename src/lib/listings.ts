@@ -33,6 +33,7 @@ const CLOSED_LISTING_ORDER = [
   "east-lansing-storage",
   "cubesmart-south-plainfield",
   "thomasville-self-storage",
+  "mountain-shore-mini-storage",
 ];
 
 const listings = (listingsFile.listings as Listing[]).map((listing) => ({

@@ -1,6 +1,20 @@
 {
   "deals": [
     {
+      "id": "mountain-shore-mini-storage",
+      "name": "Mountain Shore Mini Storage",
+      "location": "New London, NC",
+      "closedSort": "2026-02",
+      "pins": [{ "city": "New London", "state": "NC", "lat": 35.4431965, "lng": -80.2192225 }]
+    },
+    {
+      "id": "cubesmart-south-plainfield",
+      "name": "CubeSmart Self Storage of South Plainfield",
+      "location": "South Plainfield, NJ",
+      "closedSort": "2026-02",
+      "pins": [{ "city": "South Plainfield", "state": "NJ", "lat": 40.5792701, "lng": -74.4115401 }]
+    },
+    {
       "id": "space-squared-self-storage",
       "name": "Space Squared Self Storage",
       "location": "Grand Rapids, MI",

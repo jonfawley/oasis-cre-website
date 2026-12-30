@@ -150,6 +150,23 @@
         { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
         { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
       ]
+    },
+    {
+      "id": "mountain-shore-mini-storage",
+      "name": "Mountain Shore Mini Storage",
+      "city": "New London",
+      "state": "NC",
+      "price": "Confidential",
+      "units": 117,
+      "rentableSquareFeet": 18500,
+      "description": "Also known as New London Mini Storage",
+      "photo": "/listings/mountain-shore.jpg",
+      "omRequestLink": "",
+      "status": "closed",
+      "contacts": [
+        { "name": "Jon Fawley", "email": "jfawley@oasis-cre.com" },
+        { "name": "Storm Smitherman", "email": "storm@oasis-cre.com" }
+      ]
     }
   ]
 }
