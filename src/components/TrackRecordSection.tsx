@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { TrackRecordMap } from "@/components/TrackRecordMap";
-import { getTrackRecordDeals } from "@/lib/track-record";
+import { getTrackRecordDeals, trackRecordDealName } from "@/lib/track-record";
 
 type Props = {
   heading?: "h1" | "h2";
@@ -30,12 +30,12 @@ export function TrackRecordSection({ heading = "h2", showPageLink = false }: Pro
           <ol className="track-list">
             {deals.map((deal) => (
               <li key={deal.id}>
-                <strong>{deal.name}</strong>
+                <strong>{trackRecordDealName(deal)}</strong>
                 <span>{deal.location}</span>
               </li>
             ))}
           </ol>
-          <p className="track-disclaimer">Transactions completed by Jon Fawley while at Marcus & Millichap.</p>
+          <p className="track-disclaimer">*Transactions completed by Jon Fawley while at Marcus & Millichap.</p>
         </div>
       </section>
     </>

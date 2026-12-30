@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import "leaflet/dist/leaflet.css";
-import type { TrackRecordDeal } from "@/lib/track-record";
+import { trackRecordDealName, type TrackRecordDeal } from "@/lib/track-record";
 
 type Props = {
   deals: TrackRecordDeal[];
@@ -40,7 +40,7 @@ export function TrackRecordMap({ deals }: Props) {
       for (const deal of deals) {
         for (const pin of deal.pins) {
           const marker = leaflet.marker([pin.lat, pin.lng], {
-            title: `${deal.name}, ${pin.city}, ${pin.state}`,
+            title: `${trackRecordDealName(deal)}, ${pin.city}, ${pin.state}`,
             keyboard: true,
             icon: leaflet.divIcon({
               className: "track-pin",
@@ -53,7 +53,7 @@ export function TrackRecordMap({ deals }: Props) {
 
           const place = `${pin.city}, ${pin.state}`;
           marker.bindPopup(
-            `<strong>${escapeHtml(deal.name)}</strong><br>${escapeHtml(place)}`,
+            `<strong>${escapeHtml(trackRecordDealName(deal))}</strong><br>${escapeHtml(place)}`,
             {
               closeButton: true,
               autoPan: true,

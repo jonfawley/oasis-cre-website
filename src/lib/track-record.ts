@@ -12,6 +12,7 @@ export type TrackRecordDeal = {
   name: string;
   location: string;
   pins: TrackRecordPin[];
+  marcusMillichap: boolean;
 };
 
 type TrackRecordDealRecord = TrackRecordDeal & {
@@ -21,5 +22,15 @@ type TrackRecordDealRecord = TrackRecordDeal & {
 export function getTrackRecordDeals(): TrackRecordDeal[] {
   return [...(trackRecordFile.deals as TrackRecordDealRecord[])]
     .sort((a, b) => b.closedSort.localeCompare(a.closedSort))
-    .map(({ id, name, location, pins }) => ({ id, name, location, pins }));
+    .map(({ id, name, location, pins, marcusMillichap }) => ({
+      id,
+      name,
+      location,
+      pins,
+      marcusMillichap: marcusMillichap === true,
+    }));
+}
+
+export function trackRecordDealName(deal: TrackRecordDeal): string {
+  return deal.marcusMillichap ? `${deal.name}*` : deal.name;
 }
